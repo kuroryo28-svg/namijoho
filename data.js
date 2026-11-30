@@ -1,9 +1,9 @@
 const DATA = {
   "pair": "USD/JPY",
-  "rate": "159.18",
-  "stamp": "11/27 (金) 12:04 JST",
+  "rate": "159.39",
+  "stamp": "11/30 (月) 11:05 JST",
   "condition": "ふつう",
-  "note": "朝から動く。21時から上がる。月に大きいのが来る。",
+  "note": "朝から動く。21時から上がる。水に大きいのが来る。",
   "size_pips": 71,
   "size_vs_norm": "平年比 1.0",
   "face": "ぐちゃぐちゃ",
@@ -15,30 +15,30 @@ const DATA = {
     75,
     65,
     67,
-    56,
+    57,
     48,
-    52,
-    59,
+    53,
+    58,
     68,
     100,
-    91,
-    78,
+    92,
+    79,
     67,
     63,
     69,
-    88,
+    87,
     90,
-    95,
-    78,
+    90,
+    76,
     67,
     71,
-    88,
+    87,
     94,
     98
   ],
   "best_from": 21,
   "best_to": 24,
-  "norm_line": 76,
+  "norm_line": 75,
   "sessions": [
     {
       "label": "東京",
@@ -59,88 +59,88 @@ const DATA = {
   ],
   "sources": [
     {
-      "tag": "小さめ",
-      "cls": "t-min",
-      "when": "11/27",
-      "text": "オセアニア通貨主導で円安・ドル安に＝東京為替前場概況"
-    },
-    {
       "tag": "大うねり",
       "cls": "t-big",
-      "when": "11/27",
-      "text": "視る日経！ニュースNEXT【日銀12月利上げ…物価2％定着は▼ベイシア小型店都心へ】"
+      "when": "11/30",
+      "text": "日銀総裁、利上げ時期明言せず 金融環境は「引き続き緩和的」"
+    },
+    {
+      "tag": "小さめ",
+      "cls": "t-min",
+      "when": "11/30",
+      "text": "東京外国為替市場概況・10時 ドル円、伸び悩み(トレーダーズ・ウェブ)"
     },
     {
       "tag": "上は風が強い",
       "cls": "t-wind",
-      "when": "11/27",
-      "text": "「強いドル」のトランプ政権がなぜ円買いに協力？円安を放置できないアメリカの事情 | ニュースな本"
+      "when": "11/30",
+      "text": "ドル円じり高160円台定着か？12月FOMCに注目！ 米株高がドル高要因に。161円超から為替介入警戒。"
     },
     {
       "tag": "織り込み進行",
       "cls": "t-in",
-      "when": "11/27",
-      "text": "今日の為替市場ポイント：ドル・円は様子見ムードの強い展開か、引き続き薄商いが予想される"
+      "when": "11/29",
+      "text": "【本日の見通し】ドル円の地合いは上方向か"
     }
   ],
   "week": [
     {
-      "d": "月",
-      "date": "11/30",
-      "size": 96,
-      "lo": 57,
-      "hi": 120,
-      "c": "いい"
-    },
-    {
       "d": "火",
       "date": "12/1",
       "size": 80,
-      "lo": 54,
-      "hi": 137,
+      "lo": 48,
+      "hi": 113,
       "c": "ふつう"
     },
     {
       "d": "水",
       "date": "12/2",
       "size": 83,
-      "lo": 59,
-      "hi": 116,
+      "lo": 56,
+      "hi": 100,
       "c": "いい"
     },
     {
       "d": "木",
       "date": "12/3",
-      "size": 89,
-      "lo": 64,
-      "hi": 119,
-      "c": "いい"
+      "size": 79,
+      "lo": 49,
+      "hi": 93,
+      "c": "ふつう"
     },
     {
       "d": "金",
       "date": "12/4",
-      "size": 104,
-      "lo": 55,
-      "hi": 138,
+      "size": 85,
+      "lo": 57,
+      "hi": 119,
+      "c": "いい"
+    },
+    {
+      "d": "月",
+      "date": "12/7",
+      "size": 84,
+      "lo": 49,
+      "hi": 127,
       "c": "いい"
     }
   ],
-  "forecast_abstain": false,
-  "forecast_reason": "",
+  "forecast_abstain": true,
+  "forecast_reason": "似た並びが過去にない",
   "diag": {
-    "library": 509,
+    "library": 507,
     "k": 30,
-    "d_k": 6.989,
-    "d_k_pct": 84.4,
-    "spread": 0.209,
-    "oldest": 8,
-    "newest": 503,
+    "d_k": 13.531,
+    "d_k_pct": 93.2,
+    "spread": 0.188,
+    "oldest": 5,
+    "newest": 500,
     "random_med": [
-      76,
-      90,
-      80,
       97,
-      92
+      92,
+      111,
+      93,
+      99
     ]
   },
   "pick": {
@@ -154,16 +154,11 @@ const DATA = {
   ],
   "confidence": "低い",
   "wave_tercile": "mid",
-  "tokyo_pips": 24,
+  "tokyo_pips": 27,
   "tokyo_ratio": 1.0,
   "tokyo_ratio_median": 0.45,
-  "control_board": "HANABI",
+  "control_board": "WATERMAN",
   "recent_actual": [
-    {
-      "date": "11/19",
-      "d": "木",
-      "pips": 69
-    },
     {
       "date": "11/20",
       "d": "金",
@@ -192,21 +187,15 @@ const DATA = {
     {
       "date": "11/27",
       "d": "金",
-      "pips": 24
+      "pips": 45
+    },
+    {
+      "date": "11/30",
+      "d": "月",
+      "pips": 27
     }
   ],
   "review": [
-    {
-      "date": "11/19",
-      "d": "木",
-      "pred": 93,
-      "lo": 64,
-      "hi": 113,
-      "actual": 69,
-      "label": "当たり",
-      "points": 85,
-      "from": "11/18"
-    },
     {
       "date": "11/20",
       "d": "金",
@@ -268,20 +257,31 @@ const DATA = {
       "pred": 79,
       "lo": 62,
       "hi": 126,
-      "actual": 24,
+      "actual": 45,
+      "label": "かすった",
+      "points": 40,
+      "from": "11/26"
+    },
+    {
+      "date": "11/30",
+      "d": "月",
+      "pred": 96,
+      "lo": 57,
+      "hi": 120,
+      "actual": 27,
       "label": "大外し",
       "points": 10,
-      "from": "11/26"
+      "from": "11/27"
     }
   ],
-  "review_avg": 64,
+  "review_avg": 57,
   "selector_revision": 1,
   "sel_rule_version": "SEL-v1",
   "scoring_version": "v1",
   "sel_recommended_board": "HANABI",
-  "neighbor_distance": 6.989,
-  "neighbor_distance_pct": 84.4,
+  "neighbor_distance": 13.531,
+  "neighbor_distance_pct": 93.2,
   "neighbor_k": 30,
-  "abstained": false,
-  "generated_at": "2026-11-27T03:04:05.942299+00:00"
+  "abstained": true,
+  "generated_at": "2026-11-30T02:05:56.608546+00:00"
 };
