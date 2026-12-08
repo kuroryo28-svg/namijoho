@@ -1,9 +1,9 @@
 const DATA = {
   "pair": "USD/JPY",
-  "rate": "160.84",
-  "stamp": "12/7 (月) 10:58 JST",
+  "rate": "160.48",
+  "stamp": "12/8 (火) 15:50 JST",
   "condition": "ふつう",
-  "note": "朝から動く。21時から上がる。金に大きいのが来る。",
+  "note": "朝から動く。21時から上がる。水に大きいのが来る。",
   "size_pips": 68,
   "size_vs_norm": "平年比 1.0",
   "face": "ぐちゃぐちゃ",
@@ -16,7 +16,7 @@ const DATA = {
     67,
     67,
     57,
-    49,
+    50,
     53,
     59,
     65,
@@ -25,10 +25,10 @@ const DATA = {
     78,
     67,
     63,
-    68,
+    67,
     85,
-    90,
-    90,
+    89,
+    89,
     77,
     67,
     71,
@@ -57,55 +57,22 @@ const DATA = {
       "on": false
     }
   ],
-  "sources": [
-    {
-      "tag": "小さめ",
-      "cls": "t-min",
-      "when": "12/7",
-      "text": "東京為替：ドル・円は160円79銭付近でもみ合い、ユーロ・円は本日高値更新(フィスコ)"
-    },
-    {
-      "tag": "大うねり",
-      "cls": "t-big",
-      "when": "12/7",
-      "text": "ドル・円：160円76銭まで上昇、米雇用統計の下振れも意識｜FX・為替ニュース"
-    },
-    {
-      "tag": "上は風が強い",
-      "cls": "t-wind",
-      "when": "12/7",
-      "text": "ドル円、160円台後半に下落 米雇用統計の下振れで円買い優勢"
-    },
-    {
-      "tag": "織り込み進行",
-      "cls": "t-in",
-      "when": "12/6",
-      "text": "７日の東京外国為替市場見通し＝ドル・円、１６０円台半ばを軸に上値重いか(ウエルスアドバイザー)"
-    }
-  ],
+  "sources": [],
   "week": [
-    {
-      "d": "火",
-      "date": "12/8",
-      "size": 80,
-      "lo": 48,
-      "hi": 103,
-      "c": "ふつう"
-    },
     {
       "d": "水",
       "date": "12/9",
-      "size": 74,
-      "lo": 54,
-      "hi": 97,
-      "c": "ふつう"
+      "size": 84,
+      "lo": 67,
+      "hi": 113,
+      "c": "いい"
     },
     {
       "d": "木",
       "date": "12/10",
-      "size": 79,
-      "lo": 49,
-      "hi": 111,
+      "size": 80,
+      "lo": 54,
+      "hi": 100,
       "c": "ふつう"
     },
     {
@@ -113,28 +80,36 @@ const DATA = {
       "date": "12/11",
       "size": 85,
       "lo": 55,
-      "hi": 110,
+      "hi": 118,
       "c": "いい"
     },
     {
       "d": "月",
       "date": "12/14",
-      "size": 69,
-      "lo": 44,
-      "hi": 129,
-      "c": "ふつう"
+      "size": 91,
+      "lo": 56,
+      "hi": 152,
+      "c": "いい"
+    },
+    {
+      "d": "火",
+      "date": "12/15",
+      "size": 84,
+      "lo": 54,
+      "hi": 132,
+      "c": "いい"
     }
   ],
   "forecast_abstain": true,
   "forecast_reason": "似た並びが過去にない",
   "diag": {
-    "library": 507,
+    "library": 508,
     "k": 30,
-    "d_k": 15.689,
-    "d_k_pct": 96.8,
-    "spread": 0.169,
-    "oldest": 56,
-    "newest": 505,
+    "d_k": 9.155,
+    "d_k_pct": 90.3,
+    "spread": 0.217,
+    "oldest": 31,
+    "newest": 506,
     "random_med": [
       88,
       95,
@@ -154,16 +129,11 @@ const DATA = {
   ],
   "confidence": "低い",
   "wave_tercile": "mid",
-  "tokyo_pips": 32,
-  "tokyo_ratio": 1.0,
-  "tokyo_ratio_median": 0.42,
-  "control_board": "NAGI",
+  "tokyo_pips": 33,
+  "tokyo_ratio": 0.67,
+  "tokyo_ratio_median": 0.43,
+  "control_board": "WATERMAN",
   "recent_actual": [
-    {
-      "date": "11/27",
-      "d": "金",
-      "pips": 45
-    },
     {
       "date": "11/30",
       "d": "月",
@@ -192,21 +162,15 @@ const DATA = {
     {
       "date": "12/7",
       "d": "月",
-      "pips": 32
+      "pips": 74
+    },
+    {
+      "date": "12/8",
+      "d": "火",
+      "pips": 49
     }
   ],
   "review": [
-    {
-      "date": "11/26",
-      "d": "木",
-      "pred": 104,
-      "lo": 68,
-      "hi": 125,
-      "actual": 37,
-      "label": "外し",
-      "points": 25,
-      "from": "11/25"
-    },
     {
       "date": "11/27",
       "d": "金",
@@ -268,20 +232,31 @@ const DATA = {
       "pred": 103,
       "lo": 71,
       "hi": 133,
-      "actual": 32,
-      "label": "大外し",
-      "points": 10,
+      "actual": 74,
+      "label": "当たり",
+      "points": 85,
       "from": "12/4"
+    },
+    {
+      "date": "12/8",
+      "d": "火",
+      "pred": 80,
+      "lo": 48,
+      "hi": 103,
+      "actual": 49,
+      "label": "当たり",
+      "points": 85,
+      "from": "12/7"
     }
   ],
-  "review_avg": 53,
+  "review_avg": 72,
   "selector_revision": 1,
   "sel_rule_version": "SEL-v1",
   "scoring_version": "v1",
   "sel_recommended_board": "HANABI",
-  "neighbor_distance": 15.689,
-  "neighbor_distance_pct": 96.8,
+  "neighbor_distance": 9.155,
+  "neighbor_distance_pct": 90.3,
   "neighbor_k": 30,
   "abstained": true,
-  "generated_at": "2026-12-07T01:58:20.060362+00:00"
+  "generated_at": "2026-12-08T06:51:20.874056+00:00"
 };
