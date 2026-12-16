@@ -1,9 +1,9 @@
 const DATA = {
   "pair": "USD/JPY",
-  "rate": "161.95",
-  "stamp": "12/16 (水) 00:02 JST",
+  "rate": "162.08",
+  "stamp": "12/16 (水) 18:16 JST",
   "condition": "ふつう",
-  "note": "朝から動く。21時から上がる。水に大きいのが来る。",
+  "note": "朝から動く。21時から上がる。火に大きいのが来る。",
   "size_pips": 69,
   "size_vs_norm": "平年比 1.0",
   "face": "ぐちゃぐちゃ",
@@ -11,26 +11,26 @@ const DATA = {
   "best": "21–24時",
   "best_sub": "NY 重複",
   "hourly": [
-    90,
+    91,
     79,
-    68,
+    67,
     64,
     59,
     51,
-    53,
-    60,
-    64,
-    100,
-    92,
-    78,
+    52,
+    61,
     65,
+    100,
+    93,
+    78,
+    66,
     62,
     67,
     81,
     87,
-    87,
+    88,
     76,
-    65,
+    66,
     69,
     79,
     96,
@@ -61,33 +61,33 @@ const DATA = {
     {
       "tag": "小さめ",
       "cls": "t-min",
-      "when": "12/15",
-      "text": "ドル円、１６２円台に上昇 ドル高が押し上げ＝ＮＹ為替序盤"
-    },
-    {
-      "tag": "大うねり",
-      "cls": "t-big",
-      "when": "12/15",
-      "text": "米利上げ継続で、長期金利は低下傾向が続くと予想 ドットコム・バブル期と比較 野村證券・宍戸知暁"
+      "when": "12/16",
+      "text": "日銀為替市況 午後５時時点、１６２円０９～１１銭のドル高・円安"
     },
     {
       "tag": "上は風が強い",
       "cls": "t-wind",
-      "when": "12/15",
-      "text": "NY為替見通し＝ドル円、11月米PPIを見極めつつ円買い介入の可能性に要警戒か(トレーダーズ・ウェブ)"
+      "when": "12/16",
+      "text": "欧米為替見通し:ドル・円は伸び悩みか、ドル選好も為替介入に警戒(フィスコ)"
+    },
+    {
+      "tag": "大うねり",
+      "cls": "t-big",
+      "when": "12/16",
+      "text": "個人向け国債「変動10年」12月債は何％？日銀の利上げ観測でも長期金利は下落、2026年に2％超えは10"
     },
     {
       "tag": "織り込み進行",
       "cls": "t-in",
-      "when": "12/15",
-      "text": "【為替】12/14～12/18の米ドル／円を予想する"
+      "when": "12/16",
+      "text": "欧米為替：デイリー見通し カナダドル・円／対ドル相場を材料視(フィスコ)"
     }
   ],
   "week": [
     {
       "d": "木",
       "date": "12/17",
-      "size": 81,
+      "size": 78,
       "lo": 48,
       "hi": 103,
       "c": "ふつう"
@@ -95,45 +95,45 @@ const DATA = {
     {
       "d": "金",
       "date": "12/18",
-      "size": 72,
-      "lo": 54,
-      "hi": 100,
+      "size": 74,
+      "lo": 51,
+      "hi": 99,
       "c": "ふつう"
     },
     {
       "d": "月",
       "date": "12/21",
-      "size": 67,
+      "size": 71,
       "lo": 49,
-      "hi": 111,
+      "hi": 103,
       "c": "ふつう"
     },
     {
       "d": "火",
       "date": "12/22",
-      "size": 81,
-      "lo": 57,
-      "hi": 152,
-      "c": "ふつう"
+      "size": 90,
+      "lo": 55,
+      "hi": 132,
+      "c": "いい"
     },
     {
       "d": "水",
       "date": "12/23",
-      "size": 90,
+      "size": 81,
       "lo": 54,
-      "hi": 137,
-      "c": "いい"
+      "hi": 127,
+      "c": "ふつう"
     }
   ],
   "forecast_abstain": true,
   "forecast_reason": "似た並びが過去にない",
   "diag": {
-    "library": 508,
+    "library": 509,
     "k": 30,
-    "d_k": 14.182,
-    "d_k_pct": 96.8,
-    "spread": 0.189,
-    "oldest": 27,
+    "d_k": 17.267,
+    "d_k_pct": 96.9,
+    "spread": 0.158,
+    "oldest": 46,
     "newest": 501,
     "random_med": [
       95,
@@ -154,16 +154,11 @@ const DATA = {
   ],
   "confidence": "低い",
   "wave_tercile": "mid",
-  "tokyo_pips": 23,
-  "tokyo_ratio": 0.52,
+  "tokyo_pips": 25,
+  "tokyo_ratio": 0.46,
   "tokyo_ratio_median": 0.43,
   "control_board": "HANABI",
   "recent_actual": [
-    {
-      "date": "12/7",
-      "d": "月",
-      "pips": 74
-    },
     {
       "date": "12/8",
       "d": "火",
@@ -192,7 +187,12 @@ const DATA = {
     {
       "date": "12/15",
       "d": "火",
-      "pips": 42
+      "pips": 35
+    },
+    {
+      "date": "12/16",
+      "d": "水",
+      "pips": 53
     }
   ],
   "review": [
@@ -268,20 +268,20 @@ const DATA = {
       "pred": 82,
       "lo": 48,
       "hi": 105,
-      "actual": 42,
-      "label": "惜しい",
-      "points": 55,
+      "actual": 35,
+      "label": "かすった",
+      "points": 40,
       "from": "12/14"
     }
   ],
-  "review_avg": 81,
+  "review_avg": 79,
   "selector_revision": 1,
   "sel_rule_version": "SEL-v1",
   "scoring_version": "v1",
   "sel_recommended_board": "HANABI",
-  "neighbor_distance": 14.182,
-  "neighbor_distance_pct": 96.8,
+  "neighbor_distance": 17.267,
+  "neighbor_distance_pct": 96.9,
   "neighbor_k": 30,
   "abstained": true,
-  "generated_at": "2026-12-15T15:02:13.892255+00:00"
+  "generated_at": "2026-12-16T09:16:44.686483+00:00"
 };
