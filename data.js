@@ -1,9 +1,9 @@
 const DATA = {
   "pair": "USD/JPY",
-  "rate": "162.08",
-  "stamp": "12/16 (水) 18:16 JST",
+  "rate": "162.06",
+  "stamp": "12/17 (木) 10:31 JST",
   "condition": "ふつう",
-  "note": "朝から動く。21時から上がる。火に大きいのが来る。",
+  "note": "朝から動く。21時から上がる。水に大きいのが来る。",
   "size_pips": 69,
   "size_vs_norm": "平年比 1.0",
   "face": "ぐちゃぐちゃ",
@@ -12,16 +12,16 @@ const DATA = {
   "best_sub": "NY 重複",
   "hourly": [
     91,
-    79,
+    78,
     67,
-    64,
+    63,
     59,
     51,
     52,
     61,
     65,
-    100,
-    93,
+    99,
+    92,
     78,
     66,
     62,
@@ -61,68 +61,68 @@ const DATA = {
     {
       "tag": "小さめ",
       "cls": "t-min",
-      "when": "12/16",
-      "text": "日銀為替市況 午後５時時点、１６２円０９～１１銭のドル高・円安"
+      "when": "12/17",
+      "text": "東京外国為替市場概況・10時 ドル円、伸び悩み(トレーダーズ・ウェブ)"
     },
     {
       "tag": "上は風が強い",
       "cls": "t-wind",
-      "when": "12/16",
-      "text": "欧米為替見通し:ドル・円は伸び悩みか、ドル選好も為替介入に警戒(フィスコ)"
+      "when": "12/17",
+      "text": "ドル円162円台、介入なく高値圏維持 欧州通貨安と日銀・ECB会合控え警戒感"
     },
     {
       "tag": "大うねり",
       "cls": "t-big",
-      "when": "12/16",
-      "text": "個人向け国債「変動10年」12月債は何％？日銀の利上げ観測でも長期金利は下落、2026年に2％超えは10"
+      "when": "12/17",
+      "text": "豪ドルは対ドルで０．６３９０ドル台、この後９時半に豪雇用統計＝東京為替"
     },
     {
       "tag": "織り込み進行",
       "cls": "t-in",
       "when": "12/16",
-      "text": "欧米為替：デイリー見通し カナダドル・円／対ドル相場を材料視(フィスコ)"
+      "text": "東京為替見通し＝ドル円、162円の攻防に注目(トレーダーズ・ウェブ)"
     }
   ],
   "week": [
     {
-      "d": "木",
-      "date": "12/17",
-      "size": 78,
-      "lo": 48,
-      "hi": 103,
-      "c": "ふつう"
-    },
-    {
       "d": "金",
       "date": "12/18",
-      "size": 74,
-      "lo": 51,
-      "hi": 99,
+      "size": 80,
+      "lo": 48,
+      "hi": 112,
       "c": "ふつう"
     },
     {
       "d": "月",
       "date": "12/21",
-      "size": 71,
-      "lo": 49,
-      "hi": 103,
+      "size": 79,
+      "lo": 54,
+      "hi": 126,
       "c": "ふつう"
     },
     {
       "d": "火",
       "date": "12/22",
-      "size": 90,
-      "lo": 55,
-      "hi": 132,
-      "c": "いい"
+      "size": 79,
+      "lo": 49,
+      "hi": 105,
+      "c": "ふつう"
     },
     {
       "d": "水",
       "date": "12/23",
-      "size": 81,
-      "lo": 54,
+      "size": 88,
+      "lo": 57,
       "hi": 127,
-      "c": "ふつう"
+      "c": "いい"
+    },
+    {
+      "d": "木",
+      "date": "12/24",
+      "size": 95,
+      "lo": 54,
+      "hi": 138,
+      "c": "いい"
     }
   ],
   "forecast_abstain": true,
@@ -130,17 +130,17 @@ const DATA = {
   "diag": {
     "library": 509,
     "k": 30,
-    "d_k": 17.267,
-    "d_k_pct": 96.9,
-    "spread": 0.158,
-    "oldest": 46,
-    "newest": 501,
+    "d_k": 9.449,
+    "d_k_pct": 91.9,
+    "spread": 0.227,
+    "oldest": 64,
+    "newest": 500,
     "random_med": [
-      95,
       82,
       74,
       96,
-      84
+      84,
+      90
     ]
   },
   "pick": {
@@ -154,16 +154,11 @@ const DATA = {
   ],
   "confidence": "低い",
   "wave_tercile": "mid",
-  "tokyo_pips": 25,
-  "tokyo_ratio": 0.46,
+  "tokyo_pips": 16,
+  "tokyo_ratio": 0.37,
   "tokyo_ratio_median": 0.43,
   "control_board": "HANABI",
   "recent_actual": [
-    {
-      "date": "12/8",
-      "d": "火",
-      "pips": 69
-    },
     {
       "date": "12/9",
       "d": "水",
@@ -192,21 +187,15 @@ const DATA = {
     {
       "date": "12/16",
       "d": "水",
-      "pips": 53
+      "pips": 50
+    },
+    {
+      "date": "12/17",
+      "d": "木",
+      "pips": 25
     }
   ],
   "review": [
-    {
-      "date": "12/7",
-      "d": "月",
-      "pred": 103,
-      "lo": 71,
-      "hi": 133,
-      "actual": 74,
-      "label": "当たり",
-      "points": 85,
-      "from": "12/4"
-    },
     {
       "date": "12/8",
       "d": "火",
@@ -272,16 +261,27 @@ const DATA = {
       "label": "かすった",
       "points": 40,
       "from": "12/14"
+    },
+    {
+      "date": "12/17",
+      "d": "木",
+      "pred": 81,
+      "lo": 48,
+      "hi": 103,
+      "actual": 25,
+      "label": "外し",
+      "points": 25,
+      "from": "12/16"
     }
   ],
-  "review_avg": 79,
+  "review_avg": 70,
   "selector_revision": 1,
   "sel_rule_version": "SEL-v1",
   "scoring_version": "v1",
   "sel_recommended_board": "HANABI",
-  "neighbor_distance": 17.267,
-  "neighbor_distance_pct": 96.9,
+  "neighbor_distance": 9.449,
+  "neighbor_distance_pct": 91.9,
   "neighbor_k": 30,
   "abstained": true,
-  "generated_at": "2026-12-16T09:16:44.686483+00:00"
+  "generated_at": "2026-12-17T01:31:29.047362+00:00"
 };
