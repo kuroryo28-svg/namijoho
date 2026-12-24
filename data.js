@@ -1,48 +1,48 @@
 const DATA = {
   "pair": "USD/JPY",
-  "rate": "161.59",
-  "stamp": "12/23 (水) 09:38 JST",
+  "rate": "161.73",
+  "stamp": "12/24 (木) 09:38 JST",
   "condition": "ふつう",
-  "note": "朝から動く。21時から上がる。木に大きいのが来る。",
+  "note": "朝から動く。9時が山。水に大きいのが来る。",
   "size_pips": 66,
   "size_vs_norm": "平年比 0.9",
   "face": "ぐちゃぐちゃ",
   "face_sub": "ヒゲだらけ・入らない方が",
-  "best": "21–24時",
-  "best_sub": "NY 重複",
+  "best": "9–12時",
+  "best_sub": "東京",
   "hourly": [
-    92,
-    77,
-    67,
+    90,
+    76,
+    66,
     62,
     58,
     52,
     53,
-    63,
-    66,
+    64,
+    67,
     100,
-    93,
+    92,
     78,
     68,
     62,
     67,
-    79,
-    87,
+    78,
+    86,
     86,
     75,
     64,
-    67,
+    66,
     77,
     96,
-    99
+    96
   ],
-  "best_from": 21,
-  "best_to": 24,
+  "best_from": 9,
+  "best_to": 12,
   "norm_line": 74,
   "sessions": [
     {
       "label": "東京",
-      "on": false
+      "on": true
     },
     {
       "label": "ロンドン",
@@ -50,7 +50,7 @@ const DATA = {
     },
     {
       "label": "NY 重複",
-      "on": true
+      "on": false
     },
     {
       "label": "NY 後半",
@@ -59,69 +59,69 @@ const DATA = {
   ],
   "sources": [
     {
-      "tag": "上は風が強い",
-      "cls": "t-wind",
-      "when": "12/23",
-      "text": "東京為替：ドル・円は下落、円買い進み161円51銭まで(フィスコ)"
-    },
-    {
       "tag": "小さめ",
       "cls": "t-min",
-      "when": "12/23",
-      "text": "ドル円、161.51円までじり安 日経平均株価が一時380円超下落｜FX・為替ニュース"
+      "when": "12/24",
+      "text": "東京為替：ドル・円は小幅下落、円は強含み(フィスコ)"
+    },
+    {
+      "tag": "上は風が強い",
+      "cls": "t-wind",
+      "when": "12/24",
+      "text": "ドル・円は底堅い展開か、追加利上げへの思惑が強まれば円買いに振れる場面もありそう｜FX・為替ニュース"
     },
     {
       "tag": "織り込み進行",
       "cls": "t-in",
-      "when": "12/22",
-      "text": "東京為替見通し＝ドル円、今夜の米11月PCEデフレーター控えて動意薄か(トレーダーズ・ウェブ)"
+      "when": "12/23",
+      "text": "ドル/円見通し(為替/FX ニュース )：米PCE上振れで162円手前まで上げ、0.14円上昇(2026"
     },
     {
       "tag": "大うねり",
       "cls": "t-big",
-      "when": "12/22",
-      "text": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田"
+      "when": "12/23",
+      "text": "東京為替見通し＝ドル円、植田日銀総裁の講演に要注目か(トレーダーズ・ウェブ)"
     }
   ],
   "week": [
     {
-      "d": "木",
-      "date": "12/24",
-      "size": 92,
-      "lo": 62,
-      "hi": 128,
-      "c": "いい"
-    },
-    {
       "d": "金",
       "date": "12/25",
       "size": 81,
-      "lo": 58,
-      "hi": 105,
+      "lo": 56,
+      "hi": 103,
       "c": "ふつう"
     },
     {
       "d": "月",
       "date": "12/28",
-      "size": 95,
-      "lo": 76,
-      "hi": 158,
-      "c": "いい"
+      "size": 76,
+      "lo": 51,
+      "hi": 116,
+      "c": "ふつう"
     },
     {
       "d": "火",
       "date": "12/29",
-      "size": 102,
-      "lo": 72,
-      "hi": 125,
-      "c": "いい"
+      "size": 81,
+      "lo": 55,
+      "hi": 111,
+      "c": "ふつう"
     },
     {
       "d": "水",
       "date": "12/30",
-      "size": 94,
-      "lo": 65,
-      "hi": 127,
+      "size": 86,
+      "lo": 56,
+      "hi": 152,
+      "c": "いい"
+    },
+    {
+      "d": "木",
+      "date": "12/31",
+      "size": 84,
+      "lo": 49,
+      "hi": 129,
       "c": "いい"
     }
   ],
@@ -130,40 +130,35 @@ const DATA = {
   "diag": {
     "library": 509,
     "k": 30,
-    "d_k": 2.888,
-    "d_k_pct": 20.0,
-    "spread": 0.142,
-    "oldest": 28,
+    "d_k": 7.296,
+    "d_k_pct": 78.3,
+    "spread": 0.223,
+    "oldest": 59,
     "newest": 505,
     "random_med": [
-      90,
       99,
       83,
       77,
-      96
+      96,
+      104
     ]
   },
   "pick": {
-    "name": "NAGI",
-    "reason": "東京時間に値幅が出やすい。レンジの端を取る"
+    "name": "HANABI",
+    "reason": "予報が不確か。迷ったら空振りの安いほう"
   },
   "boards": [
     "HANABI",
     "WATERMAN",
     "NAGI"
   ],
-  "confidence": "高い",
+  "confidence": "低い",
   "wave_tercile": "mid",
   "tokyo_pips": 13,
-  "tokyo_ratio": 0.62,
+  "tokyo_ratio": 0.34,
   "tokyo_ratio_median": 0.45,
-  "control_board": "WATERMAN",
+  "control_board": "HANABI",
   "recent_actual": [
-    {
-      "date": "12/15",
-      "d": "火",
-      "pips": 35
-    },
     {
       "date": "12/16",
       "d": "水",
@@ -192,21 +187,15 @@ const DATA = {
     {
       "date": "12/23",
       "d": "水",
-      "pips": 15
+      "pips": 43
+    },
+    {
+      "date": "12/24",
+      "d": "木",
+      "pips": 16
     }
   ],
   "review": [
-    {
-      "date": "12/14",
-      "d": "月",
-      "pred": 80,
-      "lo": 48,
-      "hi": 103,
-      "actual": 64,
-      "label": "当たり",
-      "points": 85,
-      "from": "12/11"
-    },
     {
       "date": "12/15",
       "d": "火",
@@ -268,20 +257,31 @@ const DATA = {
       "pred": 80,
       "lo": 48,
       "hi": 103,
-      "actual": 15,
+      "actual": 43,
+      "label": "惜しい",
+      "points": 55,
+      "from": "12/22"
+    },
+    {
+      "date": "12/24",
+      "d": "木",
+      "pred": 92,
+      "lo": 62,
+      "hi": 128,
+      "actual": 16,
       "label": "大外し",
       "points": 10,
-      "from": "12/22"
+      "from": "12/23"
     }
   ],
-  "review_avg": 53,
+  "review_avg": 49,
   "selector_revision": 1,
   "sel_rule_version": "SEL-v1",
   "scoring_version": "v1",
-  "sel_recommended_board": "NAGI",
-  "neighbor_distance": 2.888,
-  "neighbor_distance_pct": 20.0,
+  "sel_recommended_board": "HANABI",
+  "neighbor_distance": 7.296,
+  "neighbor_distance_pct": 78.3,
   "neighbor_k": 30,
   "abstained": false,
-  "generated_at": "2026-12-23T00:38:04.033401+00:00"
+  "generated_at": "2026-12-24T00:38:30.637176+00:00"
 };
